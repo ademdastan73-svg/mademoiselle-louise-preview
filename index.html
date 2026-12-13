@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mademoiselle Louise — French bakery &amp; café on Main Street, Houston</title>
+<meta name="description" content="A Normandy-born chef, his grandmother's name on the door, and croissants laminated by hand every morning. French bakery & café at 1725 Main St, downtown Houston. Wed–Sat 8–4, Sun 9–3.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&family=Homemade+Apple&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Mademoiselle Louise","alternateName":"Mademoiselle Louise French Bakery & Café","url":"https://ademdastan73-svg.github.io/mademoiselle-louise-preview/","telephone":"+1-346-863-6528","email":"contact@mademoisellelouise.com","servesCuisine":["French","Pastry","Bakery","Café"],"priceRange":"$","founder":{"@type":"Person","name":"Frederick Fortin","jobTitle":"Chef & Owner"},"address":{"@type":"PostalAddress","streetAddress":"1725 Main St #1","addressLocality":"Houston","addressRegion":"TX","postalCode":"77002","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":29.7510169,"longitude":-95.3694443},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"15:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"799"},"sameAs":["https://www.instagram.com/louise.bakery/","https://www.facebook.com/Mademoisellelouisebakery"],"hasMenu":{"@type":"Menu","hasMenuSection":[{"@type":"MenuSection","name":"Viennoiseries","hasMenuItem":[{"@type":"MenuItem","name":"Croissant","offers":{"@type":"Offer","price":"3.50","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pistachio croissant"},{"@type":"MenuItem","name":"Pain au chocolat"},{"@type":"MenuItem","name":"Kouign-amann"},{"@type":"MenuItem","name":"Ham and cheese croissant","offers":{"@type":"Offer","price":"5.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Pâtisseries","hasMenuItem":[{"@type":"MenuItem","name":"Canelé"},{"@type":"MenuItem","name":"Éclair"},{"@type":"MenuItem","name":"Raspberry tart"},{"@type":"MenuItem","name":"Lemon tart"}]},{"@type":"MenuSection","name":"Pain","hasMenuItem":[{"@type":"MenuItem","name":"Traditional French baguette"}]}]}}
+</script>
+<style>
+:root{--paper:#fbf6f0;--paper2:#f5ece2;--blush:#f2d4cf;--rose:#e2a59d;--rose2:#c9786e;--cocoa:#3e2f2f;--cocoa2:#6b5655;--butter:#f4d58d;--pist:#9fbb7f;--line:#e6d9cc}
+*{box-sizing:border-box;margin:0;padding:0}
+html.lenis,html.lenis body{height:auto}
+body{background:var(--paper);color:var(--cocoa);font-family:Jost,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img{display:block;max-width:100%}
+.bod{font-family:"Bodoni Moda",Didot,serif}
+.hand{font-family:"Homemade Apple",cursive}
+.mono{font-family:"Courier Prime",monospace}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.kick{font-size:.76rem;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--rose2)}
+h2{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1;letter-spacing:-.01em}
+h2 i{font-style:italic;color:var(--rose2)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:500;letter-spacing:.04em;border:1.5px solid var(--cocoa);transition:background .25s,color .25s,transform .25s;cursor:pointer;font-family:inherit;font-size:.98rem}
+.btn:hover{transform:translateY(-2px)}
+.btn.f{background:var(--cocoa);color:var(--paper)}
+.btn.f:hover{background:var(--rose2);border-color:var(--rose2)}
+.btn.g{background:transparent;color:var(--cocoa)}
+.btn.g:hover{background:var(--blush)}
+
+/* awning */
+.awn{position:relative;z-index:30;height:46px;background:repeating-linear-gradient(90deg,var(--blush) 0 46px,var(--paper) 46px 92px)}
+.awn::after{content:"";position:absolute;left:0;right:0;top:100%;height:18px;background:radial-gradient(circle at 23px 0,var(--blush) 22px,transparent 23px) 0 0/92px 18px repeat-x,radial-gradient(circle at 69px 0,var(--paper2) 22px,transparent 23px) 0 0/92px 18px repeat-x;filter:drop-shadow(0 3px 2px rgba(62,47,47,.08))}
+.awn .wrap{display:flex;justify-content:space-between;align-items:center;height:100%;position:relative;z-index:2}
+.sign{display:inline-flex;align-items:center;gap:.6rem;background:var(--cocoa);color:var(--paper);padding:.35rem .9rem .35rem .7rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em}
+.sign b{font-family:"Bodoni Moda";font-style:italic;font-weight:500;font-size:1rem;letter-spacing:.02em}
+.sign i{width:9px;height:9px;border-radius:50%;background:#8fd18a;box-shadow:0 0 0 4px rgba(143,209,138,.25)}
+.sign.closed i{background:var(--rose);box-shadow:0 0 0 4px rgba(226,165,157,.3)}
+.awn .tel{font-size:.85rem;font-weight:500;text-decoration:none;background:var(--paper);padding:.3rem .8rem;border-radius:999px}
+
+nav{position:sticky;top:0;z-index:35;margin-top:18px;background:rgba(251,246,240,.86);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.sc{border-bottom-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:50%}
+.brand span{font-family:Jost;font-weight:300;letter-spacing:.24em;font-size:.82rem;text-transform:lowercase;line-height:1.1}
+.brand span b{display:block;font-family:"Bodoni Moda";font-style:italic;font-weight:400;font-size:1.35rem;letter-spacing:0;text-transform:none}
+.nl{display:flex;gap:2rem;font-size:.92rem;letter-spacing:.06em}
+.nl a{text-decoration:none;position:relative}
+.nl a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:var(--rose2);transition:right .3s}
+.nl a:hover::after{right:0}
+
+/* hero */
+.hero{position:relative;padding:5.5rem 0 4rem;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:2rem}
+.hero h1{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(3.4rem,8.4vw,8rem);line-height:.9;letter-spacing:-.02em}
+.hero h1 .s{display:block;font-family:Jost;font-weight:300;font-size:.2em;letter-spacing:.5em;text-transform:lowercase;margin-bottom:1.4rem;color:var(--cocoa2)}
+.hero h1 i{display:block;font-style:italic;color:var(--rose2)}
+.hero p.lead{font-size:1.18rem;max-width:30em;margin:1.8rem 0 2.2rem;color:var(--cocoa2)}
+.hero .row{display:flex;gap:.8rem;flex-wrap:wrap}
+.plate{position:relative;aspect-ratio:1/1;display:grid;place-items:center}
+.plate::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,#fff 0 56%,var(--blush) 57% 60%,#fff 61% 66%,transparent 67%);box-shadow:0 40px 60px -40px rgba(62,47,47,.45)}
+.plate img{position:relative;width:74%;transform:rotate(-8deg);filter:drop-shadow(0 18px 14px rgba(62,47,47,.28)) saturate(1.05)}
+.plate .note{position:absolute;right:2%;top:6%;transform:rotate(8deg);font-family:"Homemade Apple";font-size:1.15rem;color:var(--rose2);line-height:1.4;text-align:center}
+.plate .note svg{display:block;margin:.2rem auto 0;width:70px}
+.plate .price{position:absolute;left:4%;bottom:12%;background:#fff;border:1px dashed var(--rose);padding:.5rem .8rem;transform:rotate(-6deg);font-family:"Courier Prime";font-size:.86rem;box-shadow:0 10px 20px -12px rgba(0,0,0,.25)}
+.facts{display:flex;gap:2.6rem;margin-top:3.6rem;padding-top:1.6rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.facts div b{display:block;font-family:"Bodoni Moda";font-weight:400;font-size:1.9rem;line-height:1}
+.facts div span{font-size:.82rem;letter-spacing:.06em;color:var(--cocoa2)}
+
+/* ribbon */
+.rib{border-block:1px solid var(--line);padding:1.1rem 0;overflow:hidden;white-space:nowrap;font-family:"Bodoni Moda";font-style:italic;font-size:1.5rem;color:var(--cocoa2)}
+.rib div{display:inline-block;animation:rb 40s linear infinite}
+.rib span{margin:0 1.6rem}.rib em{font-style:normal;color:var(--rose)}
+@keyframes rb{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:7rem 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.sh p{max-width:28em;color:var(--cocoa2)}
+
+/* vitrine */
+.vit{display:grid;grid-template-columns:1.45fr .85fr;gap:2rem;align-items:start}
+.case{background:linear-gradient(180deg,#fff 0,#fffaf6 100%);border:1px solid var(--line);border-radius:28px 28px 10px 10px;padding:1.4rem 1.4rem .6rem;position:relative;box-shadow:0 30px 60px -45px rgba(62,47,47,.5)}
+.case::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.3) 42%,rgba(255,255,255,0) 52%);pointer-events:none;z-index:3}
+.tabs{display:flex;gap:.4rem;margin-bottom:1rem;flex-wrap:wrap}
+.tab{padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.85rem;letter-spacing:.06em;cursor:pointer;color:var(--cocoa)}
+.tab.on{background:var(--cocoa);color:var(--paper);border-color:var(--cocoa)}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;padding:.6rem .3rem 1.1rem;border-bottom:7px solid var(--blush);position:relative;margin-bottom:.9rem}
+.shelf::after{content:"";position:absolute;left:-1.4rem;right:-1.4rem;bottom:-14px;height:7px;background:var(--rose);opacity:.35}
+.pz{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.3rem;padding:.4rem .2rem;border-radius:16px;transition:transform .3s,background .3s,opacity .3s;font-family:inherit;color:var(--cocoa)}
+.pz svg{width:100%;max-width:120px;height:86px;filter:drop-shadow(0 8px 6px rgba(62,47,47,.12));transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.pz:hover svg{transform:translateY(-6px) rotate(-3deg)}
+.pz small{font-size:.74rem;letter-spacing:.08em;text-transform:lowercase}
+.pz.on{background:var(--blush)}
+.pz.dim{opacity:.22;pointer-events:none}
+.tag-fr{font-family:"Courier Prime";font-size:.66rem;background:#fff;border:1px solid var(--line);padding:0 .35rem;border-radius:4px}
+.ticket{background:#fff;padding:2rem 1.7rem 2.2rem;position:sticky;top:96px;font-family:"Courier Prime";box-shadow:0 24px 40px -28px rgba(62,47,47,.5);--z:10px;-webkit-mask:radial-gradient(var(--z) at 50% 0,transparent 98%,#000) 50% 0/calc(2*var(--z)) 51% repeat-x,radial-gradient(var(--z) at 50% 100%,transparent 98%,#000) 50% 100%/calc(2*var(--z)) 51% repeat-x;mask:radial-gradient(var(--z) at 50% 0,transparent 98%,#000) 50% 0/calc(2*var(--z)) 51% repeat-x,radial-gradient(var(--z) at 50% 100%,transparent 98%,#000) 50% 100%/calc(2*var(--z)) 51% repeat-x}
+.ticket .hd{text-align:center;border-bottom:1px dashed var(--cocoa2);padding-bottom:.8rem;margin-bottom:1rem;font-size:.8rem;letter-spacing:.16em}
+.ticket h3{font-family:"Bodoni Moda";font-weight:400;font-style:italic;font-size:2.2rem;line-height:1.05}
+.ticket .say{font-size:.82rem;color:var(--rose2);margin:.3rem 0 1rem}
+.ticket p{font-size:.92rem;line-height:1.55}
+.ticket blockquote{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--cocoa2)}
+.ticket blockquote cite{display:block;font-style:normal;margin-top:.35rem;font-size:.76rem;letter-spacing:.06em}
+.ticket .tot{display:flex;justify-content:space-between;margin-top:1.2rem;padding-top:.8rem;border-top:1px dashed var(--cocoa2);font-weight:700}
+.ticket .thx{text-align:center;margin-top:1rem;font-size:.75rem;letter-spacing:.2em}
+
+/* fold */
+.fold{background:var(--cocoa);color:var(--paper);border-radius:36px;padding:4.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;overflow:hidden;position:relative}
+.fold h2 i{color:var(--butter)}
+.fold .kick{color:var(--butter)}
+.fold p{color:#e7dad2;margin:1.2rem 0}
+.stage{background:#2e2222;border-radius:24px;padding:2rem;position:relative;min-height:420px;display:flex;flex-direction:column;justify-content:space-between}
+.dough{position:relative;height:220px;display:grid;place-items:center;perspective:900px}
+.slab{width:78%;height:150px;border-radius:14px;overflow:hidden;position:relative;transition:transform .7s cubic-bezier(.6,0,.3,1),height .5s;box-shadow:0 20px 30px -18px rgba(0,0,0,.6)}
+.slab .lay{position:absolute;inset:0;transition:background-size .6s}
+.slab.go{transform:rotateX(70deg) scaleY(.4)}
+.count{display:flex;align-items:center;gap:.8rem;justify-content:center;margin-top:1rem}
+.count b{font-family:"Bodoni Moda";font-weight:400;font-size:4.4rem;line-height:1;color:var(--butter);min-width:2.2ch;text-align:right}
+.count span{font-size:.9rem;letter-spacing:.06em;color:#d9c9c0;max-width:13em;line-height:1.3}
+.fmsg{text-align:center;min-height:3.2em;font-family:"Bodoni Moda";font-style:italic;font-size:1.15rem;color:#fff}
+.fbtns{display:flex;gap:.6rem;justify-content:center}
+.fold .btn.f{background:var(--butter);color:var(--cocoa);border-color:var(--butter)}
+.fold .btn.g{color:var(--paper);border-color:#7a6463}
+.fold .btn.g:hover{background:#4a3939}
+.dots{display:flex;gap:.4rem;justify-content:center;margin:.9rem 0 .6rem}
+.dots i{width:28px;height:4px;border-radius:4px;background:#5b4646}
+.dots i.on{background:var(--butter)}
+
+/* postcards */
+.posts{display:flex;gap:1.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem 4vw 2.4rem;margin:0 -4vw;scrollbar-width:thin}
+.pc{flex:0 0 min(440px,82vw);scroll-snap-align:center;background:#fff;border-radius:6px;padding:1.4rem;box-shadow:0 20px 40px -28px rgba(62,47,47,.55);position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;min-height:300px;transform:rotate(var(--r,0deg))}
+.pc:nth-child(odd){--r:-1.2deg}.pc:nth-child(even){--r:1deg}
+.pc .l{border-right:1px solid var(--line);padding-right:1rem}
+.pc .yr{font-family:"Bodoni Moda";font-size:2.6rem;line-height:1;color:var(--rose2)}
+.pc h4{font-family:"Bodoni Moda";font-weight:400;font-size:1.35rem;line-height:1.15;margin:.5rem 0}
+.pc p{font-size:.92rem;color:var(--cocoa2)}
+.pc .r{display:flex;flex-direction:column;justify-content:space-between}
+.stamp{align-self:flex-end;width:78px;height:92px;background:var(--blush);border:3px dotted #fff;outline:1px solid var(--rose);display:grid;place-items:center;text-align:center;font-family:"Bodoni Moda";font-style:italic;font-size:.82rem;line-height:1.1;padding:.3rem;color:var(--cocoa)}
+.stamp b{display:block;font-size:1.4rem}
+.pmark{width:96px;height:96px;border:2px solid rgba(201,120,110,.4);border-radius:50%;display:grid;place-items:center;font-family:"Courier Prime";font-size:.62rem;letter-spacing:.14em;color:rgba(201,120,110,.8);transform:rotate(-14deg);text-align:center;line-height:1.3;position:absolute;right:76px;top:14px}
+.pc .addr{font-family:"Homemade Apple";font-size:.92rem;line-height:1.9;color:var(--cocoa);background:repeating-linear-gradient(transparent 0 26px,var(--line) 26px 27px)}
+.drag{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cocoa2)}
+
+/* recipe card */
+.recipe{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.card{background:#fff;padding:2.4rem 2.2rem;transform:rotate(-2deg);box-shadow:0 30px 50px -32px rgba(62,47,47,.55);position:relative;background-image:repeating-linear-gradient(transparent 0 33px,#efe3d8 33px 34px);background-position:0 70px}
+.card::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;transform:translateX(-50%) rotate(3deg);background:rgba(242,212,207,.85)}
+.card .tt{font-family:"Bodoni Moda";font-style:italic;font-size:1.9rem;border-bottom:2px solid var(--rose);padding-bottom:.4rem;margin-bottom:1rem}
+.card .ln{font-family:"Homemade Apple";font-size:1.02rem;line-height:34px;color:#4b3a3a}
+.card .sig{text-align:right;font-family:"Homemade Apple";color:var(--rose2);margin-top:.6rem}
+.recipe blockquote{font-family:"Bodoni Moda";font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.3;margin:1.4rem 0}
+.recipe p{color:var(--cocoa2);margin-bottom:1rem}
+
+/* window */
+.win{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;align-items:start}
+.pol{background:#fff;padding:.8rem .8rem 3rem;box-shadow:0 20px 34px -24px rgba(62,47,47,.5);position:relative}
+.pol img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pol figcaption{position:absolute;left:0;right:0;bottom:.7rem;text-align:center;font-family:"Homemade Apple";font-size:.9rem;color:var(--cocoa2)}
+.w1{grid-column:1/6;transform:rotate(-2deg)}.w2{grid-column:6/10;transform:rotate(1.5deg);margin-top:3rem}.w3{grid-column:10/13;transform:rotate(-1deg)}
+.wq{grid-column:2/9;margin-top:2rem;font-family:"Bodoni Moda";font-size:clamp(1.4rem,2.6vw,2.2rem);line-height:1.3}
+.wq cite{display:block;font-family:Jost;font-style:normal;font-size:.85rem;letter-spacing:.1em;color:var(--cocoa2);margin-top:.8rem}
+
+/* guestbook */
+.book{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:10px;box-shadow:0 30px 60px -40px rgba(62,47,47,.6);position:relative;min-height:420px}
+.book::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:40px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(62,47,47,.08) 45%,rgba(62,47,47,.12) 50%,rgba(62,47,47,.08) 55%,transparent);pointer-events:none}
+.pg{padding:2.6rem 2.6rem 4rem;background-image:repeating-linear-gradient(transparent 0 31px,#f0e4da 31px 32px);background-position:0 18px;transition:opacity .35s}
+.pg .e{margin-bottom:1.6rem}
+.pg .e p{font-family:"Bodoni Moda";font-style:italic;font-size:1.12rem;line-height:32px}
+.pg .e cite{display:block;font-family:"Homemade Apple";font-style:normal;color:var(--rose2);font-size:.9rem;margin-top:.2rem}
+.bnav{position:absolute;bottom:1.1rem;left:0;right:0;display:flex;justify-content:center;gap:1rem;align-items:center;font-family:"Courier Prime";font-size:.85rem}
+.bnav button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:1.1rem;color:var(--cocoa)}
+.stars{font-family:"Bodoni Moda";font-size:4.6rem;line-height:1}
+
+/* order */
+.boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2rem 1.8rem;position:relative;overflow:hidden;transition:transform .3s}
+.box:hover{transform:translateY(-6px)}
+.box svg{width:92px;height:80px;margin-bottom:1.2rem}
+.box h3{font-family:"Bodoni Moda";font-weight:400;font-size:1.7rem;line-height:1.1}
+.box p{color:var(--cocoa2);margin:.7rem 0 1.2rem;font-size:.97rem}
+.box a{font-weight:500;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--rose2);padding-bottom:2px}
+.ahead{margin-top:1.6rem;text-align:center;font-family:"Courier Prime";font-size:.92rem;color:var(--cocoa2)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.street{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.street svg{width:100%;height:auto;display:block}
+.hours{width:100%;border-collapse:collapse;font-family:"Courier Prime";font-size:1rem;margin:1.2rem 0 1.6rem}
+.hours td{padding:.55rem 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--rose2);font-weight:700}
+.hours tr.off td{color:#b4a39d}
+.tips{display:grid;gap:.7rem;margin-top:1.4rem}
+.tips div{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem;color:var(--cocoa2)}
+.tips b{color:var(--cocoa)}
+.tips span.i{flex:0 0 34px;height:34px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:1rem}
+
+.fin{text-align:center;padding:8rem 0 6rem}
+.fin h2{font-size:clamp(3rem,8vw,7rem)}
+.fin p{color:var(--cocoa2);margin:1.2rem auto 2rem;max-width:30em}
+.fin .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:2.4rem 0 3rem;font-size:.88rem;color:var(--cocoa2)}
+footer .wrap{display:flex;justify-content:space-between;gap:1.6rem;flex-wrap:wrap}
+footer b{color:var(--cocoa);font-weight:500}
+
+.rv{opacity:0;transform:translateY(28px)}
+.callpill{display:none}
+
+@media (max-width:920px){
+  body{font-size:16px}
+  .nl{display:none}
+  .awn{height:40px;background-size:auto}
+  .awn .tel{display:none}
+  .hero{padding:3rem 0 3rem}
+  .hero .grid{grid-template-columns:1fr}
+  .plate{max-width:420px;margin:0 auto;order:-1;width:86%}
+  .facts{gap:1.6rem}
+  .vit,.fold,.recipe,.visit{grid-template-columns:1fr}
+  .ticket{position:relative;top:0}
+  .shelf{grid-template-columns:repeat(3,1fr)}
+  .fold{padding:2.4rem 1.4rem;border-radius:26px}
+  .stage{padding:1.4rem;min-height:380px}
+  .win{grid-template-columns:1fr 1fr}
+  .w1{grid-column:1/3}.w2{grid-column:1/2;margin-top:0}.w3{grid-column:2/3}.wq{grid-column:1/3}
+  .book{grid-template-columns:1fr}
+  .book::after{display:none}
+  .pg+.pg{display:none}
+  .pg{padding:2rem 1.5rem 4.5rem}
+  .boxes{grid-template-columns:1fr}
+  .pc{grid-template-columns:1fr}
+  .pc .l{border-right:0;padding-right:0}
+  .pmark{right:20px;top:auto;bottom:20px}
+  .stamp{position:absolute;right:1.2rem;top:1.2rem;width:62px;height:74px}
+  .pc .addr{display:none}
+  .pc .l{padding-right:78px}.pc .yr{font-size:2rem}
+  .sec{padding:5rem 0}
+  .fbtns .btn{white-space:nowrap;padding:.8rem 1.1rem;font-size:.92rem}
+  .card{padding:2rem 1.4rem}.card .tt{font-size:1.45rem}.card .ln{font-size:.9rem}
+  .callpill{display:inline-flex;position:fixed;right:1rem;bottom:1rem;z-index:40;background:var(--cocoa);color:var(--paper);border-radius:999px;padding:.95rem 1.3rem;text-decoration:none;font-weight:500;box-shadow:0 14px 30px -12px rgba(62,47,47,.6);gap:.5rem;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){.rib div{animation:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+
+<div class="awn"><div class="wrap">
+  <span class="sign" id="sign"><i></i><b id="sg-a">Ouvert</b><span id="sg-b">open until 4 pm</span></span>
+  <a class="tel" href="tel:+13468636528">346-863-6528</a>
+</div></div>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span>mademoiselle<b>Louise</b></span></a>
+  <div class="nl"><a href="#vitrine">La vitrine</a><a href="#fold">The croissant</a><a href="#story">Frederick</a><a href="#order">Order</a><a href="#visit">Visit</a></div>
+  <a class="btn f" href="#visit" style="padding:.7rem 1.2rem;font-size:.9rem">Find us</a>
+</div></nav>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+  <div>
+    <h1><span class="s">boulangerie · pâtisserie · café</span>Bonjour,<i>Houston.</i></h1>
+    <p class="lead">A Normandy-born chef, his grandmother’s name over the door, and croissants laminated by hand every morning on Main Street. This is as close to a Paris corner bakery as downtown gets.</p>
+    <div class="row"><a class="btn f" href="#vitrine">See what’s in the case</a><a class="btn g" href="tel:+13468636528">Call 346-863-6528</a></div>
+    <div class="facts">
+      <div><b>4.7</b><span>799 Google reviews</span></div>
+      <div><b>123</b><span>reviews mention the croissants</span></div>
+      <div><b>Main St.</b><span>steps from the Metro rail</span></div>
+    </div>
+  </div>
+  <div class="plate" id="plate">
+    <img src="img/croissant.png" alt="A golden, flaky croissant from Mademoiselle Louise" id="cro">
+    <div class="note">baked this<br>morning<svg viewBox="0 0 80 30" fill="none" stroke="#c9786e" stroke-width="2" stroke-linecap="round"><path d="M4 6c10 18 30 22 56 14"/><path d="M52 12l9 8-11 4"/></svg></div>
+    <div class="price">CROISSANT ........ $3.50</div>
+  </div>
+</div></section>
+
+<div class="rib" aria-hidden="true"><div>
+  <span>croissant <em>✿</em></span><span>pain au chocolat <em>✿</em></span><span>canelé <em>✿</em></span><span>kouign-amann <em>✿</em></span><span>éclair au café <em>✿</em></span><span>tarte aux framboises <em>✿</em></span><span>baguette tradition <em>✿</em></span><span>croque monsieur <em>✿</em></span>
+  <span>croissant <em>✿</em></span><span>pain au chocolat <em>✿</em></span><span>canelé <em>✿</em></span><span>kouign-amann <em>✿</em></span><span>éclair au café <em>✿</em></span><span>tarte aux framboises <em>✿</em></span><span>baguette tradition <em>✿</em></span><span>croque monsieur <em>✿</em></span>
+</div></div>
+
+<section class="sec" id="vitrine"><div class="wrap">
+  <div class="sh rv"><div><div class="kick">La vitrine</div><h2>Point at the <i>glass.</i></h2></div><p>Not sure what a kouign-amann is? Nobody judges here. Tap anything in the case and we’ll tell you what it is, how to say it, and what people thought.</p></div>
+  <div class="vit">
+    <div class="case rv">
+      <div class="tabs" id="tabs"><button class="tab on" data-c="all">Tout</button><button class="tab" data-c="vien">Viennoiseries</button><button class="tab" data-c="pat">Pâtisseries</button><button class="tab" data-c="sal">Pain &amp; salé</button></div>
+      <div id="shelves"></div>
+    </div>
+    <aside class="ticket rv" aria-live="polite">
+      <div class="hd">MADEMOISELLE LOUISE<br>1725 MAIN ST · HOUSTON</div>
+      <h3 id="tk-n">Croissant</h3>
+      <div class="say" id="tk-s">say: krwah-SAHN</div>
+      <p id="tk-d"></p>
+      <blockquote id="tk-q"></blockquote>
+      <div class="tot"><span id="tk-c">VIENNOISERIE</span><span id="tk-p">$3.50</span></div>
+      <div class="thx">MERCI · À BIENTÔT</div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="sec" id="fold" style="padding-top:2rem"><div class="wrap">
+  <div class="fold">
+    <div class="rv">
+      <div class="kick">Le feuilletage</div>
+      <h2>Why the croissant <i>shatters.</i></h2>
+      <p>A croissant is dough and a sheet of cold butter, rolled out and folded in thirds, again and again. Every fold triples the layers. Get it right and the oven puffs them apart into hundreds of crisp leaves.</p>
+      <p>Try it. Fold the dough and watch the butter layers multiply. (Frederick has already done this by the time you wake up.)</p>
+    </div>
+    <div class="stage rv">
+      <div class="dough"><div class="slab" id="slab"><div class="lay" id="lay"></div></div></div>
+      <div class="count"><b id="fl">1</b><span id="fs">layer of butter inside the dough</span></div>
+      <div class="dots" id="fdots"><i></i><i></i><i></i><i></i></div>
+      <div class="fmsg" id="fm">Here’s the dough with one block of butter.</div>
+      <div class="fbtns"><button class="btn f" id="fbtn">Fold in thirds</button><button class="btn g" id="frst">Start over</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="story"><div class="wrap">
+  <div class="recipe">
+    <div class="card rv" aria-label="A recipe card in Louisette's handwriting">
+      <div class="tt">Tarte normande · de Louisette</div>
+      <div class="ln">6 apples from the orchard, sliced thin<br>1 pâte brisée, rolled by hand<br>cream, eggs, a little sugar<br>one good splash of calvados<br>bake until the kitchen smells like Sunday<br>let the boy have the first slice</div>
+      <div class="sig">— Louise</div>
+    </div>
+    <div class="rv">
+      <div class="kick">The name on the door</div>
+      <h2>Louise was his <i>grandmother.</i></h2>
+      <blockquote>Frederick learned pastry in Normandy, from his grandmother Louise and his mother Cécile.</blockquote>
+      <p>Louise (everyone called her “Louisette”) made the Normandy apple tart with calvados. Cécile made crêpes and galettes. Frederick grew up between the two kitchens, then spent his career somewhere else entirely: in telecommunications, working across Africa and the Middle East.</p>
+      <p>The pastry never let go of him. So he went back to school in France, earned his pastry and baking diplomas, and opened a bakery with his grandmother’s name on it.</p>
+    </div>
+  </div>
+  <div style="margin-top:5rem" class="rv"><div class="sh" style="margin-bottom:1.4rem"><div><div class="kick">From Normandy to Main Street</div><h2 style="font-size:clamp(2rem,4vw,3.2rem)">Postcards from the <i>road here.</i></h2></div><span class="drag">← drag →</span></div></div>
+  <div class="posts" id="posts">
+    <article class="pc"><div class="l"><div class="yr">Normandie</div><h4>Two kitchens, two teachers</h4><p>Grandmother Louise with her apple tart and calvados. Mother Cécile with her crêpes and galettes. That’s where it starts.</p></div><div class="r"><div class="stamp"><span><b>✿</b>Louisette</span></div><div class="addr">to: Frederick<br>the kitchen table<br>Normandie</div></div><div class="pmark">NORMANDIE<br>FRANCE</div></article>
+    <article class="pc"><div class="l"><div class="yr">Abroad</div><h4>A career in telecom</h4><p>Years of work across Africa and the Middle East. Good work, far from the oven. The idea of changing everything kept coming back.</p></div><div class="r"><div class="stamp"><span><b>☎</b>Telecom</span></div><div class="addr">to: Frederick<br>somewhere far<br>from home</div></div><div class="pmark">PAR AVION</div></article>
+    <article class="pc"><div class="l"><div class="yr">Paris</div><h4>Rue de Vaugirard</h4><p>“Sivkheng and I were walking past a famous patisserie on the rue Vaugirard in Paris… and that was when it clicked.”</p></div><div class="r"><div class="stamp"><span><b>✦</b>Macarons</span></div><div class="addr">to: Sivkheng<br>rue de Vaugirard<br>Paris</div></div><div class="pmark">PARIS<br>VAUGIRARD</div></article>
+    <article class="pc"><div class="l"><div class="yr">École</div><h4>Back to school</h4><p>A pastry diploma (CAP) at the École Nationale Supérieure de la Pâtisserie in Yssingeaux, then a baking diploma in Paris.</p></div><div class="r"><div class="stamp"><span><b>CAP</b>Pâtissier</span></div><div class="addr">to: Chef<br>Yssingeaux<br>Haute-Loire</div></div><div class="pmark">YSSINGEAUX</div></article>
+    <article class="pc"><div class="l"><div class="yr">Houston</div><h4>1725 Main Street</h4><p>After 15 years of visiting family and friends in Texas, Houston won. The bakery opened downtown with a big window into the kitchen.</p></div><div class="r"><div class="stamp"><span><b>★</b>Texas</span></div><div class="addr">to: you<br>1725 Main St #1<br>Houston TX</div></div><div class="pmark">HOUSTON<br>TX 77002</div></article>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:2rem"><div class="wrap">
+  <div class="sh rv"><div><div class="kick">The big window</div><h2>Watch them <i>bake.</i></h2></div><p>There’s a large window straight into the kitchen. Grab a seat at the window bar, order a café crème and watch the next tray come out.</p></div>
+  <div class="win">
+    <figure class="pol w1 rv"><img src="img/macarons.jpg" alt="Pistachio macarons and an espresso with roses" loading="lazy"><figcaption>macarons &amp; un petit café</figcaption></figure>
+    <figure class="pol w2 rv"><img src="img/pain.jpg" alt="Swirled country loaves dusted with flour" loading="lazy"><figcaption>pain de campagne</figcaption></figure>
+    <figure class="pol w3 rv"><img src="img/latte.jpg" alt="Latte art being poured" loading="lazy" style="aspect-ratio:3/4"><figcaption>café crème</figcaption></figure>
+    <blockquote class="wq rv">“It’s neat that you can see what’s going on behind the scenes through a large window into the kitchen.”<cite>CHERISE W. · GOOGLE</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="sec" id="book" style="background:var(--paper2)"><div class="wrap">
+  <div class="sh rv"><div><div class="kick">Livre d’or</div><h2>The <i>guestbook.</i></h2></div><div style="text-align:right"><div class="stars">4.7</div><div style="color:var(--cocoa2);font-size:.9rem">799 reviews on Google</div></div></div>
+  <div class="book rv"><div class="pg" id="pgL"></div><div class="pg" id="pgR"></div>
+    <div class="bnav"><button id="bp" aria-label="Previous page">←</button><span id="bn">1 / 4</span><button id="bx" aria-label="Next page">→</button></div></div>
+</div></section>
+
+<section class="sec" id="order"><div class="wrap">
+  <div class="sh rv"><div><div class="kick">À commander</div><h2>For the <i>occasion.</i></h2></div><p>Birthdays, office mornings, weddings. Order ahead and it’ll be boxed and waiting.</p></div>
+  <div class="boxes">
+    <div class="box rv">
+      <svg viewBox="0 0 92 80"><rect x="8" y="34" width="76" height="40" rx="4" fill="#f2d4cf" stroke="#3e2f2f" stroke-width="2"/><path d="M8 34h76l-8-14H16z" fill="#fff" stroke="#3e2f2f" stroke-width="2"/><rect x="42" y="20" width="8" height="54" fill="#c9786e"/><path d="M46 20c-10-14-22-6-12 0M46 20c10-14 22-6 12 0" fill="none" stroke="#c9786e" stroke-width="3"/></svg>
+      <h3>Custom cakes</h3><p>Entremets and celebration cakes, made to order. One customer ordered a day ahead and had it ready the next morning.</p><a href="tel:+13468636528">Call to order →</a>
+    </div>
+    <div class="box rv">
+      <svg viewBox="0 0 92 80"><g fill="#f4d58d" stroke="#3e2f2f" stroke-width="1.6"><circle cx="46" cy="14" r="7"/><circle cx="38" cy="28" r="7"/><circle cx="54" cy="28" r="7"/><circle cx="30" cy="42" r="7"/><circle cx="46" cy="42" r="7"/><circle cx="62" cy="42" r="7"/><circle cx="22" cy="56" r="7"/><circle cx="38" cy="56" r="7"/><circle cx="54" cy="56" r="7"/><circle cx="70" cy="56" r="7"/></g><path d="M20 30c14 6 38 6 52-2M14 48c20 8 46 8 66-2" fill="none" stroke="#c9786e" stroke-width="1.4" stroke-dasharray="3 3"/><rect x="12" y="66" width="68" height="6" rx="3" fill="#3e2f2f"/></svg>
+      <h3>Croquembouche</h3><p>The French tower of cream puffs and caramel, for weddings and big celebrations. Ask about sizes and dates.</p><a href="mailto:contact@mademoisellelouise.com?subject=Croquembouche">Ask about a croquembouche →</a>
+    </div>
+    <div class="box rv">
+      <svg viewBox="0 0 92 80"><rect x="6" y="40" width="80" height="32" rx="4" fill="#fff" stroke="#3e2f2f" stroke-width="2"/><rect x="14" y="26" width="64" height="18" rx="3" fill="#f2d4cf" stroke="#3e2f2f" stroke-width="2"/><rect x="22" y="12" width="48" height="18" rx="3" fill="#fff" stroke="#3e2f2f" stroke-width="2"/><path d="M14 56h64" stroke="#c9786e" stroke-width="2" stroke-dasharray="4 4"/></svg>
+      <h3>Wholesale &amp; offices</h3><p>Croissants and viennoiseries for cafés, hotels and office breakfasts, baked the same morning.</p><a href="mailto:contact@mademoisellelouise.com?subject=Wholesale">Email about wholesale →</a>
+    </div>
+  </div>
+  <p class="ahead rv">✎ Please order at least 24 hours ahead. For anything today, call the bakery.</p>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:2rem"><div class="wrap">
+  <div class="visit">
+    <div class="street rv" aria-label="Illustrated map of Main Street">
+      <svg viewBox="0 0 600 460" font-family="Jost">
+        <rect width="600" height="460" fill="#fbf6f0"/>
+        <g fill="#f5ece2" stroke="#e6d9cc"><rect x="30" y="30" width="200" height="120" rx="8"/><rect x="30" y="300" width="200" height="130" rx="8"/><rect x="370" y="30" width="200" height="120" rx="8"/><rect x="370" y="300" width="200" height="130" rx="8"/><rect x="370" y="170" width="200" height="110" rx="8"/></g>
+        <rect x="30" y="170" width="200" height="110" rx="8" fill="#f2d4cf" stroke="#c9786e" stroke-width="2"/>
+        <rect x="250" y="0" width="100" height="460" fill="#efe4d8"/>
+        <path d="M285 0V460M315 0V460" stroke="#3e2f2f" stroke-width="2" stroke-dasharray="10 8" opacity=".55"/>
+        <rect x="0" y="152" width="600" height="16" fill="#efe4d8"/><rect x="0" y="282" width="600" height="16" fill="#efe4d8"/>
+        <text x="300" y="440" text-anchor="middle" font-size="13" letter-spacing="3" fill="#6b5655">MAIN ST · METRO RED LINE</text>
+        <g transform="translate(300 92)"><rect x="-26" y="-14" width="52" height="28" rx="14" fill="#3e2f2f"/><text y="5" text-anchor="middle" fill="#fbf6f0" font-size="12" letter-spacing="1">METRO</text></g>
+        <g transform="translate(130 225)"><path d="M-70 -34h140l-10 -14h-120z" fill="#fff" stroke="#3e2f2f" stroke-width="1.6"/><g fill="#f2d4cf">
+          <path d="M-70 -34h20v10a10 10 0 0 1-20 0z"/><path d="M-30 -34h20v10a10 10 0 0 1-20 0z"/><path d="M10 -34h20v10a10 10 0 0 1-20 0z"/><path d="M50 -34h20v10a10 10 0 0 1-20 0z"/></g>
+          <text y="12" text-anchor="middle" font-family="Bodoni Moda" font-style="italic" font-size="18" fill="#3e2f2f">Mademoiselle Louise</text>
+          <text y="34" text-anchor="middle" font-size="11" letter-spacing="1.5" fill="#6b5655">1725 MAIN ST · SUITE 1</text></g>
+        <g transform="translate(470 225)" font-size="12" fill="#6b5655" text-anchor="middle"><text y="-6">free street parking</text><text y="12" font-weight="600" fill="#3e2f2f">on Sundays</text></g>
+        <g transform="translate(130 365)" font-size="12" fill="#6b5655" text-anchor="middle"><text y="-4">outdoor tables</text><text y="14">(dogs welcome)</text></g>
+        <path d="M222 212c26-6 30-30 52-34" fill="none" stroke="#c9786e" stroke-width="2" stroke-dasharray="4 5"/>
+      </svg>
+    </div>
+    <div class="rv">
+      <div class="kick">Venez nous voir</div>
+      <h2>Come <i>by.</i></h2>
+      <table class="hours" id="hours">
+        <tr data-d="3"><td>Wednesday</td><td>8:00 – 4:00</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:00 – 4:00</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:00 – 4:00</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:00 – 4:00</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>9:00 – 3:00</td></tr>
+        <tr data-d="1" class="off"><td>Monday</td><td>fermé</td></tr>
+        <tr data-d="2" class="off"><td>Tuesday</td><td>fermé</td></tr>
+      </table>
+      <div class="row" style="display:flex;gap:.7rem;flex-wrap:wrap"><a class="btn f" href="https://www.google.com/maps/place/Mademoiselle+Louise/@29.7510169,-95.3694443,17z" target="_blank" rel="noopener">Directions</a><a class="btn g" href="tel:+13468636528">346-863-6528</a></div>
+      <div class="tips">
+        <div><span class="i">🚇</span><span><b>Take the rail.</b> The Main Street Metro line runs right past the door.</span></div>
+        <div><span class="i">🅿️</span><span><b>Sunday is easy.</b> Downtown street parking is free on Sundays.</span></div>
+        <div><span class="i">🐶</span><span><b>Bring the dog.</b> Sit outside. There have been homemade dog treats.</span></div>
+        <div><span class="i">🇫🇷</span><span><b>On parle français.</b> The team is happy to chat in French.</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="fin"><div class="wrap rv">
+  <div class="kick">À demain</div>
+  <h2>See you <i>tomorrow morning.</i></h2>
+  <p>The case is full at opening. The pistachio croissants don’t last.</p>
+  <div class="row"><a class="btn f" href="#visit">Plan your visit</a><a class="btn g" href="https://www.instagram.com/louise.bakery/" target="_blank" rel="noopener">@louise.bakery</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Mademoiselle Louise</b> · French bakery &amp; café<br>1725 Main St #1, Houston, TX 77002 · 346-863-6528<br>contact@mademoisellelouise.com</div>
+  <div>Chef &amp; owner Frederick Fortin<br>Named for Louise “Louisette”, Normandie</div>
+</div></footer>
+<a class="callpill" href="tel:+13468636528">☎ Call the bakery</a>
+
+<script>
+// ---- açık/kapalı tabelası (Houston saati) ----
+(function(){
+  const H={0:[9,15],3:[8,16],4:[8,16],5:[8,16],6:[8,16]};
+  const now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"}));
+  const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  const fmt=x=>(x>12?x-12:x)+(x>=12?" pm":" am");
+  const names=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  const sg=document.getElementById("sign"),a=document.getElementById("sg-a"),b=document.getElementById("sg-b");
+  if(H[d]&&h>=H[d][0]&&h<H[d][1]){a.textContent="Ouvert";b.textContent="open until "+fmt(H[d][1])}
+  else{sg.classList.add("closed");a.textContent="Fermé";
+    let k=d,first=true;for(let i=0;i<8;i++){if(H[k]&&(!first||h<H[k][0])){b.textContent="opens "+(i===0?"today":i===1?"tomorrow":names[k])+" at "+fmt(H[k][0]);break}k=(k+1)%7;first=false}}
+  const tr=document.querySelector(`#hours tr[data-d="${d}"]`);if(tr)tr.classList.add("today");
+})();
+
+// ---- vitrin ----
+const C="#3e2f2f",S='stroke="#3e2f2f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"';
+const ART={
+ croissant:`<svg viewBox="0 0 120 86"><path d="M14 58c4-20 22-36 46-36s42 16 46 36c-6 6-14 6-20 2-4-12-14-18-26-18s-22 6-26 18c-6 4-14 4-20-2z" fill="#e7a85a" ${S}/><path d="M38 34c4 8 6 16 6 26M60 24v34M82 34c-4 8-6 16-6 26" fill="none" ${S}/><path d="M26 42c4 4 6 10 6 16M94 42c-4 4-6 10-6 16" fill="none" ${S}/></svg>`,
+ pistache:`<svg viewBox="0 0 120 86"><path d="M14 58c4-20 22-36 46-36s42 16 46 36c-6 6-14 6-20 2-4-12-14-18-26-18s-22 6-26 18c-6 4-14 4-20-2z" fill="#e7a85a" ${S}/><path d="M30 36c10-8 20 4 30-6s22 2 30 6" fill="none" stroke="#9fbb7f" stroke-width="6" stroke-linecap="round"/><g fill="#7a9b5a"><circle cx="44" cy="32" r="2.4"/><circle cx="62" cy="27" r="2.4"/><circle cx="78" cy="33" r="2.4"/></g></svg>`,
+ chocolat:`<svg viewBox="0 0 120 86"><rect x="16" y="26" width="88" height="40" rx="12" fill="#e9ad5f" ${S}/><path d="M16 40h88M16 52h88" fill="none" ${S}/><rect x="10" y="38" width="10" height="16" rx="3" fill="#5a3a2c" ${S}/><rect x="100" y="38" width="10" height="16" rx="3" fill="#5a3a2c" ${S}/></svg>`,
+ kouign:`<svg viewBox="0 0 120 86"><path d="M60 12l14 14 20-2-2 20 14 14-18 8-4 18-18-8-18 8-4-18-18-8 14-14-2-20 20 2z" fill="#c9823e" ${S}/><circle cx="60" cy="46" r="14" fill="#e3a65a" ${S}/><path d="M52 44c4-6 14-4 14 4s-10 8-10 2" fill="none" ${S}/></svg>`,
+ canele:`<svg viewBox="0 0 120 86"><path d="M38 72l4-48c6-6 30-6 36 0l4 48c-10 6-34 6-44 0z" fill="#7b3f22" ${S}/><ellipse cx="60" cy="24" rx="18" ry="5" fill="#b8692e" ${S}/><path d="M47 28l-2 44M54 29l-1 45M66 29l1 45M73 28l2 44" fill="none" stroke="#3e2f2f" stroke-width="1.6"/></svg>`,
+ eclair:`<svg viewBox="0 0 120 86"><rect x="12" y="34" width="96" height="30" rx="15" fill="#e2a560" ${S}/><path d="M18 40c0-6 6-10 14-10h56c8 0 14 4 14 10v4H18z" fill="#8a5a3a" ${S}/><path d="M34 36h10M56 35h12M80 36h8" stroke="#c7946a" stroke-width="2" stroke-linecap="round"/></svg>`,
+ framboise:`<svg viewBox="0 0 120 86"><ellipse cx="60" cy="54" rx="46" ry="18" fill="#e3b27a" ${S}/><ellipse cx="60" cy="48" rx="40" ry="14" fill="#f6e3c6" ${S}/><g fill="#d4485a" stroke="#3e2f2f" stroke-width="1.6">${[...Array(11)].map((_,i)=>{const a=i/11*6.28;return `<circle cx="${60+Math.cos(a)*28}" cy="${48+Math.sin(a)*9}" r="5.4"/>`}).join("")}<circle cx="60" cy="48" r="5.4"/></g></svg>`,
+ citron:`<svg viewBox="0 0 120 86"><ellipse cx="60" cy="54" rx="46" ry="18" fill="#e3b27a" ${S}/><ellipse cx="60" cy="48" rx="40" ry="14" fill="#f4d34f" ${S}/><path d="M44 46c4-6 8-6 10 0M62 44c4-7 9-7 11 0" fill="#fff" ${S}/><path d="M82 44l6-6M86 40l2 6" stroke="#9fbb7f" stroke-width="3" stroke-linecap="round"/></svg>`,
+ macaron:`<svg viewBox="0 0 120 86"><ellipse cx="60" cy="60" rx="34" ry="12" fill="#b9d29a" ${S}/><rect x="28" y="44" width="64" height="10" rx="5" fill="#fbf2e2" ${S}/><ellipse cx="60" cy="40" rx="34" ry="13" fill="#b9d29a" ${S}/><path d="M28 48c8 2 56 2 64 0" fill="none" stroke="#7a9b5a" stroke-width="1.6" stroke-dasharray="2 3"/></svg>`,
+ baguette:`<svg viewBox="0 0 120 86"><path d="M10 64c20-26 66-50 100-46 4 6-2 12-8 14-30 10-58 26-84 42-6 2-10-4-8-10z" fill="#d9944a" ${S}/><path d="M34 52l10-10M54 40l10-9M74 30l10-7" stroke="#f3d29c" stroke-width="5" stroke-linecap="round"/></svg>`,
+ croque:`<svg viewBox="0 0 120 86"><rect x="18" y="40" width="84" height="26" rx="6" fill="#f2deb5" ${S}/><path d="M18 50h84" stroke="#e3a1a1" stroke-width="5"/><path d="M14 34c10-10 82-10 92 0v8H14z" fill="#e8b85f" ${S}/><path d="M30 34c3 4 9 4 12 0M56 32c3 5 9 5 12 0M80 34c3 4 9 4 12 0" fill="#f6dd8c" ${S}/></svg>`,
+ quiche:`<svg viewBox="0 0 120 86"><path d="M16 50a44 16 0 0 0 88 0v8a44 16 0 0 1-88 0z" fill="#d9a35f" ${S}/><ellipse cx="60" cy="50" rx="44" ry="16" fill="#f3d27e" ${S}/><g fill="#7a9b5a"><circle cx="46" cy="48" r="3"/><circle cx="70" cy="52" r="3"/><circle cx="62" cy="44" r="2.4"/></g><path d="M16 50c0 4 4 7 8 8M104 50c0 4-4 7-8 8" fill="none" ${S}/></svg>`
+};
+const P=[
+ {k:"croissant",n:"Croissant",s:"krwah-SAHN",c:"vien",p:"$3.50",d:"The test of any French bakery. All butter, laminated by hand, crisp outside and honeycombed inside. They’ll warm it for you.",q:["The croissants are light and flaky with tender insides.","Farwa H."]},
+ {k:"pistache",n:"Croissant pistache",s:"krwah-SAHN pees-TASH",c:"vien",p:"signature",d:"The house signature: a croissant filled with pistachio cream. Houstonia called it out when the bakery opened. Regulars plan their mornings around it.",q:["Their pistachio croissants especially.","Anthony V., a regular for years"]},
+ {k:"chocolat",n:"Pain au chocolat",s:"pan oh shoh-koh-LAH",c:"vien",p:"",d:"The same croissant dough, rolled around two bars of dark chocolate. Ask what it’s called in the south of France at your own risk.",q:["Highly recommend their pain au chocolat.","Anton S."]},
+ {k:"kouign",n:"Kouign-amann",s:"kween-ah-MAHN",c:"vien",p:"",d:"From Brittany: butter, sugar and dough folded together until the outside caramelizes into a crackly shell.",q:["The kouign amann was our favorite, very buttery.","Jainif M."]},
+ {k:"canele",n:"Canelé",s:"kan-LAY",c:"pat",p:"",d:"Bordeaux’s little fluted cake. Dark caramelized crust, soft rum-and-vanilla custard inside. Mentioned in 18 reviews.",q:["The canele was great, not too sweet.","Olivia C."]},
+ {k:"eclair",n:"Éclair au café",s:"ay-KLAIR oh ka-FAY",c:"pat",p:"",d:"Choux pastry filled with real coffee cream, not vanilla in disguise. Chocolate, vanilla and pistachio depending on the day.",q:["The coffee eclair was very good, filled with coffee cream and not regular blend vanilla like other places.","Mélody P."]},
+ {k:"framboise",n:"Tarte aux framboises",s:"tart oh frahm-BWAHZ",c:"pat",p:"",d:"Buttery tart shell, pastry cream, a crown of fresh raspberries. The one people photograph before eating.",q:["Especially the raspberry tart, which was so good!","Leen"]},
+ {k:"citron",n:"Tarte au citron",s:"tart oh see-TROHN",c:"pat",p:"",d:"Sharp, bright lemon curd in a crisp shell. The reset button after a croissant.",q:["I loved the lemon tart and the croissant.","Alex"]},
+ {k:"baguette",n:"Baguette tradition",s:"bah-GET",c:"sal",p:"",d:"Crackly crust, open crumb, baked through the day. Houstonia called one warm “roughly the size of a baseball bat.”",q:["The baguettes taste just like in France.","Martin P."]},
+ {k:"croque",n:"Croque monsieur",s:"krok muh-SYUH",c:"sal",p:"",d:"Ham, béchamel and cheese on pain de mie, toasted until it bubbles. Lunch, the Paris way.",q:["The croque monsieur’s are just perfect!","Tonia L."]},
+ {k:"quiche",n:"Quiche",s:"keesh",c:"sal",p:"",d:"Savory custard tart, a different filling most days: vegetarian, chicken and goat cheese, and more.",q:["The quiche tastes exactly like home.","Christophe L."]},
+ {k:"macaron",n:"Macaron",s:"mah-kah-ROHN",c:"pat",p:"",d:"Almond meringue shells with a soft middle. The rue de Vaugirard is where this whole bakery started, so these mean something.",q:["Beautiful pastries, bread, and other confections are on display here.","Mary M."]}
+];
+const sh=document.getElementById("shelves");
+const per=innerWidth<=920?3:4;
+for(let i=0;i<P.length;i+=per){const row=document.createElement("div");row.className="shelf";
+  P.slice(i,i+per).forEach(x=>{const b=document.createElement("button");b.className="pz";b.dataset.k=x.k;b.dataset.c=x.c;b.innerHTML=ART[x.k]+`<small>${x.n.toLowerCase()}</small>`;b.addEventListener("click",()=>pick(x.k));row.appendChild(b)});
+  sh.appendChild(row)}
+function pick(k){const x=P.find(p=>p.k===k);document.querySelectorAll(".pz").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+  tkN.textContent=x.n;tkS.textContent="say: "+x.s;tkD.textContent=x.d;tkQ.innerHTML=`“${x.q[0]}”<cite>— ${x.q[1]}, Google</cite>`;
+  tkC.textContent={vien:"VIENNOISERIE",pat:"PÂTISSERIE",sal:"PAIN & SALÉ"}[x.c];tkP.textContent=x.p||"ask at the case";
+  if(window.gsap)gsap.fromTo(".ticket",{y:8,rotate:-.6},{y:0,rotate:0,duration:.5,ease:"back.out(2)"});}
+const tkN=document.getElementById("tk-n"),tkS=document.getElementById("tk-s"),tkD=document.getElementById("tk-d"),tkQ=document.getElementById("tk-q"),tkC=document.getElementById("tk-c"),tkP=document.getElementById("tk-p");
+pick("pistache");
+document.getElementById("tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));
+  const c=t.dataset.c;document.querySelectorAll(".pz").forEach(b=>b.classList.toggle("dim",c!=="all"&&b.dataset.c!==c));
+  const first=P.find(p=>c==="all"||p.c===c);if(first)pick(first.k)});
+
+// ---- hamur katlama ----
+let folds=0;const lay=document.getElementById("lay"),slab=document.getElementById("slab"),fl=document.getElementById("fl"),fs=document.getElementById("fs"),fm=document.getElementById("fm"),dots=[...document.querySelectorAll("#fdots i")];
+const MSG=["Here’s the dough with one block of butter.","One fold. Three layers of butter. Still just dough.","Nine layers. Getting flaky.","Twenty-seven. That’s a croissant. Into the fridge, then the oven.","Too far! At 81 the layers get so thin they melt together. More folds isn’t better."];
+function paint(){const n=Math.pow(3,folds);const px=Math.max(2,150/(n*2+1));
+  lay.style.background=`repeating-linear-gradient(180deg,#e9c48a 0 ${px}px,#fbe7a3 ${px}px ${px*2}px)`;
+  fl.textContent=n;fs.textContent=n===1?"layer of butter inside the dough":"layers of butter inside the dough";fm.textContent=MSG[folds];
+  dots.forEach((d,i)=>d.classList.toggle("on",i<folds));
+  document.getElementById("fbtn").textContent=folds>=4?"That’s enough":"Fold in thirds";document.getElementById("fbtn").disabled=folds>=4;}
+document.getElementById("fbtn").addEventListener("click",()=>{if(folds>=4)return;slab.classList.add("go");setTimeout(()=>{folds++;paint();slab.classList.remove("go")},450)});
+document.getElementById("frst").addEventListener("click",()=>{folds=0;paint()});
+paint();
+
+// ---- defter ----
+const G=[
+ ["Wow! This was the best most authentic French pastry and breakfast place I’ve been to outside of France.","Meredith G."],
+ ["The kind of place where you would move to a city just to have access to this wonderful bakery.","John K."],
+ ["Thank you so much to the entire team and the owners for representing French values so beautifully here in Houston.","Clément N."],
+ ["It’s clear they not only are talented but they deeply care.","Thomas, coming for 4+ years"],
+ ["The pecan pie was so good I flew one all the way back to the Netherlands with me.","Ainee A."],
+ ["Love this place and my family loves to come speak with owner and staff in French.","Chris O."],
+ ["Both Husaina and Marissa greeted me with a lovely smile. Great vibes!","Christophe L."],
+ ["Evan the cashier was so kind and explained the different pastries to me!","Astra"],
+ ["Staff speaks French, authentic French pâtisserie… they even made homemade dog treats for my dog.","Nadia R."],
+ ["I’m still eating these pastries two days later, and they aren’t stale and gross.","Erin E."],
+ ["We stopped in for breakfast on my grandmother’s birthday, and it was exceptional.","Olivia C."],
+ ["Finally there is a delicious, friendly bakery downtown.","George Z."],
+ ["One of the best pastries I’ve ever had. I’m being honest.","Artur B."],
+ ["As a French person… by far the best bakery in town, the owners are the nicest people.","Luane P."],
+ ["A bit of France in downtown Houston.","Californika T."],
+ ["Simplicity and quality holding hands together.","Christophe L."]
+];
+let pg=0;const mob=innerWidth<=920,per2=mob?2:4,pages=Math.ceil(G.length/per2);
+function book(){const s=G.slice(pg*per2,pg*per2+per2),h=mob?2:2;
+  const e=x=>x?`<div class="e"><p>“${x[0]}”</p><cite>${x[1]}</cite></div>`:"";
+  pgL.innerHTML=s.slice(0,h).map(e).join("");pgR.innerHTML=mob?"":s.slice(2,4).map(e).join("");
+  bn.textContent=(pg+1)+" / "+pages}
+bp.onclick=()=>{pg=(pg-1+pages)%pages;book()};bx.onclick=()=>{pg=(pg+1)%pages;book()};book();
+</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(()=>{
+  gsap.registerPlugin(ScrollTrigger);
+  const lenis=new Lenis({lerp:.1});window.__lenis=lenis;lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  addEventListener("load",()=>{lenis.resize();ScrollTrigger.refresh()});
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const t=a.getAttribute("href");if(t.length>1&&document.querySelector(t)){e.preventDefault();lenis.scrollTo(t,{offset:-80})}}));
+  const nav=document.getElementById("nav");ScrollTrigger.create({start:60,onUpdate:s=>nav.classList.toggle("sc",s.scroll()>60)});
+  gsap.utils.toArray(".rv").forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 90%"}}));
+  // hero: kruvasan dönüşü + fare
+  gsap.from("#cro",{rotate:-40,scale:.7,opacity:0,duration:1.4,ease:"elastic.out(1,.6)",delay:.2});
+  gsap.from(".hero h1 .s,.hero h1 i,.hero .lead,.hero .row,.facts",{y:30,opacity:0,stagger:.12,duration:1,ease:"power3.out"});
+  gsap.to("#cro",{rotate:8,y:-30,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+  const pl=document.getElementById("plate");addEventListener("pointermove",e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;gsap.to(pl,{rotateY:x*10,rotateX:-y*8,duration:.8,transformPerspective:900})});
+  // vitrin pastaları sırayla
+  ScrollTrigger.create({trigger:".case",start:"top 85%",once:true,onEnter:()=>gsap.fromTo(".pz",{y:24},{y:0,stagger:.05,duration:.7,ease:"back.out(1.6)"})});
+  // kartpostallar sürükle
+  const ps=document.getElementById("posts");let dn=false,sx=0,sl=0;
+  ps.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;dn=true;sx=e.clientX;sl=ps.scrollLeft;ps.style.scrollSnapType="none";ps.setPointerCapture(e.pointerId)});
+  ps.addEventListener("pointermove",e=>{if(dn)ps.scrollLeft=sl-(e.clientX-sx)});
+  ps.addEventListener("pointerup",()=>{dn=false;ps.style.scrollSnapType=""});
+})();
+</script>
+</body>
+</html>
